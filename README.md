@@ -25,5 +25,8 @@ pip install -e ".[measure]"
 python scripts/measure_lengths.py --model Qwen/Qwen3-4B --out-dir results/lengths
 ```
 
+Pause with Ctrl+C at any time, or shut the PC down. Run the same command again to resume.
+Finished chunks of 20 puzzles are kept; a stop loses at most one chunk.
+
 Pick the generation cap near the p75 of completion length. If more than 25% of
 completions hit `--max-tokens`, p75 is censored: raise `--max-tokens` and run again.
